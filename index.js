@@ -243,7 +243,7 @@ async function createShipCanvas(user1, user2, rate) {
 
 client.once(Events.ClientReady, () => {
     console.log(`[BOT AKTİF] ${client.user.tag} olarak giriş yapıldı!`);
-    client.user.setActivity('.ship | .itirafsetup', { type: 3 });
+    client.user.setActivity('.ship | .itiraf', { type: 3 });
 });
 
 client.on('messageCreate', async (message) => {
